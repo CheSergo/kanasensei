@@ -1,0 +1,21 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets and local overrides (never commit)
+**/Makefile.local
+**/backup.sql
+**/*.sql.backup
+api/deploy/env/.env
+api/deploy/env/postgres.env
+api/deploy/env/api.env
+api/deploy/env/frontend.env
+api/deploy/.env
+api/deploy/.env.production
+
+# Optional: keep real dev DB settings out of git
+# api/config/config.development.yaml

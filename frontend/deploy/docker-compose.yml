@@ -1,0 +1,114 @@
+# VPS: publish `nginx-proxy` on ports 80 + 443; pull pre-built images (no compose `build`).
+#
+# Substitute YOUR_* image names before deploy.
+# Database: `.env`; Postgres is official `postgres:16-bookworm` with ICU Russian locale (`POSTGRES_INITDB_ARGS` — see `deploy/postgres/README.md`).
+services:
+  nginx-proxy:
+    image: YOUR_REGISTRY/kanasensei-nginx-proxy:latest
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx-certs/fullchain.pem:/etc/nginx/certs/fullchain.pem:ro
+      - ./nginx-certs/privkey.pem:/etc/nginx/certs/privkey.pem:ro
+    networks:
+      - kanasensei
+    depends_on:
+      - frontend
+      - api
+
+  postgres:
+    image: postgres:16-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale-provider=icu --icu-locale=ru-RU"
+      POSTGRES_DB: ${POSTGRES_DB:-kanasensei}
+      POSTGRES_USER: ${POSTGRES_USER:-kanasensei}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    networks:
+      - kanasensei
+    healthcheck:
+      test:
+        ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kanasensei} -d ${POSTGRES_DB:-kanasensei}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # golang-migrate: not started by plain `compose up`; use profile `migrate`.
+  db-migrate:
+    image: migrate/migrate:v4.18.3
+    profiles: ["migrate"]
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./db/migrations:/migrations:ro
+    command:
+      - "-path=/migrations"
+      - "-database"
+      - "postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable"
+      - "-verbose"
+      - "up"
+
+  # Rollback: `docker compose --profile migrate-down run --rm db-migrate-down` (optional env MIGRATE_DOWN_STEPS, default 1).
+  db-migrate-down:
+    image: migrate/migrate:v4.18.3
+    profiles: ["migrate-down"]
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./db/migrations:/migrations:ro
+    command:
+      - "-path=/migrations"
+      - "-database"
+      - "postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable"
+      - "-verbose"
+      - "down"
+      - "${MIGRATE_DOWN_STEPS:-1}"
+
+  frontend:
+    image: YOUR_REGISTRY/kanasensei-frontend:latest
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks:
+      - kanasensei
+
+  api:
+    image: YOUR_REGISTRY/kanasensei-api:latest
+    restart: unless-stopped
+    command:
+      [
+        "-env", "production",
+        "-port", "4000",
+        "-limiter-enabled=true",
+        "-limiter-rps", "30",
+        "-limiter-burst", "50",
+        "-cors-trusted-origins=https://kanasensei.ru https://www.kanasensei.ru",
+      ]
+    expose:
+      - "4000"
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable
+
+networks:
+  kanasensei:
+    driver: bridge
+
+volumes:
+  postgres_data:

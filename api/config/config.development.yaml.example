@@ -1,0 +1,13 @@
+# Copy to config.development.yaml if you prefer keeping secrets in a gitignored file:
+#   cp config/config.development.yaml.example config/config.development.yaml
+# Then add config/config.development.yaml to .gitignore (optional).
+
+env: development
+base_url: http://localhost:4000
+frontend_base_url: http://localhost:5173
+
+db_user: kanasensei
+db_user_password: changeme
+host: 127.0.0.1
+port: "5432"
+db_name: kanasensei_dev

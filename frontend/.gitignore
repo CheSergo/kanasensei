@@ -1,0 +1,100 @@
+# Dependencies
+node_modules/
+
+# Production / preview builds
+dist/
+dist-ssr/
+
+# Local env and secrets (.env.example stays tracked)
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+
+# Deploy secrets on VPS (examples stay tracked)
+deploy/.env
+!deploy/.env.example
+
+# TLS material (see deploy/nginx-certs/.gitignore)
+deploy/nginx-certs/*.pem
+deploy/nginx-certs/*.key
+deploy/nginx-certs/*.crt
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Vite / Vue / tooling caches
+.vite/
+.vite-inspect/
+.cache/
+*.tsbuildinfo
+.eslintcache
+.prettiercache
+.stylelintcache
+*.local
+
+# Test / coverage
+coverage/
+.nyc_output/
+.vitest/
+*.vitest-result/
+test-results/
+playwright-report/
+blob-report/
+
+# Cypress (keep cypress/e2e and support/ in git; ignore artifacts)
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+.cypress/
+
+# Other package managers (repo uses npm + package-lock.json)
+pnpm-lock.yaml
+yarn.lock
+bun.lock
+bun.lockb
+
+# OS junk
+.DS_Store
+Thumbs.db
+*[Dd]esktop.ini
+ehthumbs.db
+Desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.cursor/
+.zed/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# Hosting / CI artifacts (if added later)
+.vercel/
+.netlify/
+.turbo/
+
+# Misc
+*.tgz
+.rollup.cache/
+*.zip

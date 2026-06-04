@@ -1,0 +1,11 @@
+# Local / production secrets (examples in deploy/env/*.example stay tracked)
+deploy/env/.env
+deploy/env/postgres.env
+deploy/env/api.env
+deploy/env/frontend.env
+deploy/.env
+deploy/.env.production
+
+Makefile.local
+backup.sql
+*.sql.backup

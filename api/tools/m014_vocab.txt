@@ -1,0 +1,277 @@
+駅|eki|えき|станция|station|noun|place,travel
+電車|densha|でんしゃ|поезд|train|noun|travel,place
+バス|basu|ばす|автобус|bus|noun|travel,katakana
+タクシー|takushii|たくしー|такси|taxi|noun|travel,katakana
+自転車|jitensha|じてんしゃ|велосипед|bicycle|noun|travel
+自動車|jidousha|じどうしゃ|автомобиль|car|noun|travel
+飛行機|hikouki|ひこうき|самолёт|airplane|noun|travel
+空港|kuukou|くうこう|аэропорт|airport|noun|travel,place
+道|michi|みち|дорога|road|noun|place
+駅前|ekimae|えきまえ|у станции|station-front|noun|place
+会社|kaisha|かいしゃ|компания|company|noun|place
+図書館|toshokan|としょかん|библиотека|library|noun|place
+郵便局|yuubinkyoku|ゆうびんきょく|почта|post office|noun|place
+銀行|ginkou|ぎんこう|банк|bank|noun|place
+公園|kouen|こうえん|парк|park|noun|place
+地下鉄|chikatetsu|ちかてつ|метро|subway|noun|travel
+切符|kippu|きっぷ|билет|ticket|noun|travel
+信号|shingo|しんごう|светофор|traffic light|noun|city
+ホテル|hoteru|ほてる|отель|hotel|noun|place,katakana
+レストラン|resutoran|れすとらん|ресторан|restaurant|noun|food,katakana
+角|kado|かど|угол (улицы)|street corner|noun|city
+橋|hashi|はし|мост|bridge|noun|place
+港|minato|みなと|порт|harbor|noun|place
+森|mori|もり|лес|forest|noun|nature
+砂漠|sabaku|さばく|пустыня|desert|noun|nature
+島|shima|しま|остров|island|noun|nature
+湖|mizuumi|みずうみ|озеро|lake|noun|nature
+部屋|heya|へや|комната|room|noun|home
+窓|mado|まど|окно|window|noun|home
+鍵|kagi|かぎ|ключ|key|noun|object
+ドア|doa|どあ|дверь|door|noun|home,katakana
+ソファー|sofaa|そふぁー|диван|sofa|noun|home,katakana
+冷蔵庫|reizouko|れいぞうこ|холодильник|fridge|noun|home
+テレビ|terebi|てれび|телевизор|TV|noun|object,katakana
+パソコン|pasokon|ぱそこん|компьютер|PC|noun|object,katakana
+スマホ|sumaho|すまほ|смартфон|smartphone|noun|object,katakana
+ニュース|nyuusu|にゅーす|новости|news|noun|media,katakana
+スポーツ|supootsu|すぽーつ|спорт|sports|noun|hobby,katakana
+ケーキ|keeki|けーき|торт|cake|noun|food,katakana
+パン|pan|ぱん|хлеб|bread|noun|food,katakana
+ジュース|juusu|じゅーす|сок|juice|noun|food,katakana
+コーヒー|koohii|こーひー|кофе|coffee|noun|food,katakana
+ビール|biiru|びーる|пиво|beer|noun|food,katakana
+ピザ|piza|ぴざ|пицца|pizza|noun|food,katakana
+ラーメン|raamen|らーめん|лапша рамен|ramen|noun|food,katakana
+おにぎり|onigiri|おにぎり|рисовый ком|onigiri|noun|food
+寿司|sushi|すし|суши|sushi|noun|food
+卵|tamago|たまご|яйцо|egg|noun|food
+チーズ|chiizu|ちーず|сыр|cheese|noun|food,katakana
+バター|bataa|ばたー|масло|butter|noun|food,katakana
+砂糖|satou|さとう|сахар|sugar|noun|food
+塩|shio|しお|соль|salt|noun|food
+アメリカ|amerika|あめりか|США|America|noun|place,katakana
+イギリス|igirisu|いぎりす|Британия|UK|noun|place,katakana
+フランス|furansu|ふらんす|Франция|France|noun|place,katakana
+ドイツ|doitsu|どいつ|Германия|Germany|noun|place,katakana
+イタリア|itaria|いたりあ|Италия|Italy|noun|place,katakana
+スペイン|supein|すぺいん|Испания|Spain|noun|place,katakana
+オーストラリア|oosutoraria|おーすとらりあ|Австралия|Australia|noun|place,katakana
+カナダ|kanada|かなだ|Канада|Canada|noun|place,katakana
+中国|chuugoku|ちゅうごく|Китай|China|noun|place
+韓国|kankoku|かんこく|Корея|South Korea|noun|place
+タイ|thai|たい|Таиланд|Thailand|noun|place,katakana
+インド|indo|いんど|Индия|India|noun|place,katakana
+ブラジル|burajiru|ぶらじる|Бразилия|Brazil|noun|place,katakana
+ロシア|roshia|ろしあ|Россия|Russia|noun|place,katakana
+数学|suugaku|すうがく|математика|math|noun|study
+英語|eigo|えいご|англ.|English lang|noun|study
+理科|rika|りか|науки|science subject|noun|study
+社会|shakai|しゃかい|общество (урок)|social studies|noun|study
+歴史|rekishi|れきし|история|history|noun|study
+美術|bijutsu|びじゅつ|изобразит.|fine arts|noun|study
+体育|taiiku|たいいく|физра|PE class|noun|study
+宿題|shukudai|しゅくだい|домашка|homework|noun|education
+質問|shitsumon|しつもん|вопрос|question|noun|education
+答え|kotae|こたえ|ответ|answer|noun|education
+問題|mondai|もんだい|задача|problem|noun|education
+試験|shiken|しけん|экзамен|exam|noun|education
+作文|sakubun|さくぶん|сочинение|essay|noun|education
+辞書|jisho|じしょ|словарь|dictionary|noun|object
+ノート|nooto|のーと|тетрадь|notebook|noun|education,katakana
+鉛筆|enpitsu|えんぴつ|карандаш|pencil|noun|education
+医者|isha|いしゃ|врач|doctor|noun|people
+看護師|kangoshi|かんごし|медсестра|nurse|noun|people
+警察官|keisatsukan|けいさつかん|полиц.|police officer|noun|people
+運転手|untenshu|うんてんしゅ|водитель|driver|noun|people
+アルバイト|arubaito|あるばいと|подраб.|part-time work|noun|work,katakana
+歌手|kashuu|かしゅ|певец|singer|noun|people
+画家|gaka|がか|художник|painter|noun|people
+作家|sakka|さっか|писатель|author|noun|people
+シャツ|shaatsu|しゃつ|рубашка|shirt|noun|clothing,katakana
+ズボン|zubon|ずぼん|брюки|pants|noun|clothing,katakana
+スカート|sukaato|すかーと|юбка|skirt|noun|clothing,katakana
+靴|kutsu|くつ|обувь|shoes|noun|clothing
+帽子|boushi|ぼうし|шапка|hat|noun|clothing
+手袋|tebukuro|てぶくろ|перчатки|gloves|noun|clothing
+傘|kasa|かさ|зонт|umbrella|noun|object
+財布|saifu|さいふ|кошелёк|wallet|noun|object
+時計|tokei|とけい|часы / часы-будильник|clock; watch|noun|object
+写真|shashin|しゃしん|фото|photo|noun|object
+カメラ|kamera|かめら|камера|camera|noun|object,katakana
+地図|chizu|ちず|карта|map|noun|object
+旅行|ryokou|りょこう|путешествие|travel (n)|noun|travel
+赤|aka|あか|красный цвет|red|noun|color
+青|ao|あお|синий|blue (n/adj noun)|noun|color
+黄色|kiiro|きいろ|жёлтый|yellow|noun|color
+緑|midori|みどり|зелёный|green (n)|noun|color
+茶色|chairo|ちゃいろ|коричн.|brown|noun|color
+黒|kuro|くろ|чёрный|black|noun|color
+灰|hai|はい|серый (пепел)|ash color|noun|color
+運動|undou|うんどう|спорт упраж.|exercise|noun|hobby
+運動場|undoujou|うんどうじょう|площадка|sport field|noun|place
+サッカー|sakkaa|さっかー|футбол|soccer|noun|sport,katakana
+テニス|tenisu|てにす|теннис|tennis|noun|sport,katakana
+バスケ|basuke|ばすけ|баскетбол|basketball|noun|sport,katakana
+野球|yakyuu|やきゅう|бейсбол|baseball|noun|sport
+卓球|takkyuu|たっきゅう|наст.тен.|table tennis|noun|sport
+スキー|sukii|すきー|лыжи|skiing|noun|sport,katakana
+思う|omou|おもう|думать|to think|verb|verb,godan
+知る|shiru|しる|знать|to know|verb|verb,godan
+分かる|wakaru|わかる|понимать|to understand|verb|verb,godan
+考える|kangaeru|かんがえる|размыслить|to think over|verb|verb,ichidan
+言う|iu|いう|сказать|to say|verb|verb,godan
+伝える|tsutaeru|つたえる|передавать|to convey|verb|verb,godan
+答える|kotaeru|こたえる|отвечать|to answer|verb|verb,ichidan
+教える|oshieru|おしえる|учить другого|to teach|verb|verb,ichidan
+習う|narau|ならう|учиться навыку|to learn habit|verb|verb,godan
+覚える|oboeru|おぼえる|запомнить|to remember|verb|verb,ichidan
+忘れる|wasureru|わすれる|забыть|to forget|verb|verb,ichidan
+待つ|matsu|まつ|ждать|to wait|verb|verb,godan
+止まる|tomaru|とまる|остановиться|to stop intr.|verb|verb,godan
+止める|tomeru|とめる|остановить|to stop trans.|verb|verb,ichidan
+始める|hajimeru|はじめる|начать|to begin trans.|verb|verb,ichidan
+終わる|owaru|おわる|кончиться|to end intr.|verb|verb,godan
+続ける|tsuzukeru|つづける|продолжать|to continue|verb|verb,ichidan
+使う|tsukau|つかう|использовать|to use|verb|verb,godan
+作る|tsukuru|つくる|делать созд.|to make|verb|verb,godan
+閉める|shimeru|しめる|закрыть|to close|verb|verb,ichidan
+開ける|akeru|あける|открыть|to open trans.|verb|verb,ichidan
+立つ|tatsu|たつ|встать|to stand intr.|verb|verb,godan
+座る|suwaru|すわる|сидеть sit|to sit|verb|verb,godan
+入る|hairu|はいる|войти intr.|to enter|verb|verb,godan
+出る|deru|でる|выйти|to exit|verb|verb,ichidan
+着る|kiru|きる|надеть|to wear (upper)|verb|verb,ichidan
+脱ぐ|nugu|ぬぐ|снять|to take off|verb|verb,godan
+洗う|arau|あらう|мыть wash|to wash|verb|verb,godan
+持つ|motsu|もつ|держать carry|to hold|verb|verb,godan
+送る|okuru|おくる|посылать send|to send|verb|verb,godan
+返す|kaesu|かえす|вернуть|to return obj.|verb|verb,godan
+借りる|kariru|かりる|занять|to borrow|verb|verb,ichidan
+貸す|kasu|かす|дать напрокат|to lend|verb|verb,godan
+届ける|todokeru|とどける|доставить|to deliver (trans)|verb|verb,ichidan
+並ぶ|narabu|ならぶ|выстроиться|to line up intr.|verb|verb,godan
+並べる|naraberu|ならべる|расставить|to line up trans.|verb|verb,ichidan
+曲がる|magaru|まがる|повернуть|to turn intr.|verb|verb,godan
+曲げる|mageru|まげる|согнуть|to bend trans.|verb|verb,ichidan
+暖かい|atatakai|あたたかい|тёплый|warm|adjective|adjective,i-adj
+楽しい|tanoshii|たのしい|весёлый|fun|adjective|adjective,i-adj
+辛い|karai|からい|острый|spicy/hot flavor|adjective|adjective,i-adj
+甘い|amai|あまい|сладкий|sweet taste|adjective|adjective,i-adj
+苦い|nigai|にがい|горький|bitter|adjective|adjective,i-adj
+酸っぱい|suppai|すっぱい|кислый|sour|adjective|adjective,i-adj
+硬い|katai|かたい|твёрдый|hard|adjective|adjective,i-adj
+柔らかい|yawakai|やわらかい|мягкий|soft to touch|adjective|adjective,i-adj
+広い|hiroi|ひろい|широкий|wide|adjective|adjective,i-adj
+狭い|semai|せまい|узкий narrow|narrow|adjective|adjective,i-adj
+深い|fukai|ふかい|глубокий|deep|adjective|adjective,i-adj
+浅い|asai|あさい|мелкий shallow|shallow|adjective|adjective,i-adj
+強い|tsuyoi|つよい|сильный|strong|adjective|adjective,i-adj
+弱い|yowai|よわい|слабый|weak|adjective|adjective,i-adj
+重い|omoi|おもい|тяжёлый|heavy|adjective|adjective,i-adj
+軽い|karui|かるい|лёгкий|light mass|adjective|adjective,i-adj
+明るい|akarui|あかるい|яркий свет.|bright/light|adjective|adjective,i-adj
+暗い|kurai|くらい|тёмный|dark|adjective|adjective,i-adj
+早い|hayai|はやい|ранний;быст.|early/fast|adjective|adjective,i-adj
+遅い|osoi|おそい|поздний|slow late|adjective|adjective,i-adj
+汚い|kitanai|きたない|грязный|dirty|adjective|adjective,i-adj
+きれい|kirei|きれい|красиво (na-like)|beautiful/clean|na-adjective|adjective,na-adj
+静か|shizuka|しずか|тишина|quiet|na-adjective|adjective,na-adj
+元気|genki|げんき|бодрость|healthy/cheer|na-adjective|adjective,na-adj
+簡単|kantan|かんたん|просто|simple|na-adjective|basic
+大事|daiji|だいじ|важное|important|na-adjective|basic
+親切|shinsetsu|しんせつ|дружел.|kind|na-adjective|basic
+準備|junbi|じゅんび|подготовка|preparation (n)|noun|education
+工事|kouji|こうじ|строительство|construction|noun|city
+調べる|shiraberu|しらべる|исследовать|to look up|verb|verb,ichidan
+決める|kimeru|きめる|решить|to decide|verb|verb,ichidan
+変える|kaeru|かえる|изменять trans.|to change trans.|verb|verb,godan
+変わる|kawaru|かわる|измениться|to change intr.|verb|verb,godan
+助ける|tasukeru|たすける|помогать|to help|verb|verb,ichidan
+守る|mamoru|まもる|защищать|to protect|verb|verb,godan
+増える|fueru|ふえる|расти intr.|to increase intr.|verb|verb,godan
+減る|heru|へる|уменьшаться|to decrease intr.|verb|verb,godan
+選ぶ|erabu|えらぶ|выбирать|to choose|verb|verb,godan
+売る|uru|うる|продавать|to sell|verb|verb,godan
+勝つ|katsu|かつ|побеждать|to win|verb|verb,godan
+負ける|makeru|まける|проигрывать|to lose|verb|verb,ichidan
+運ぶ|hakobu|はこぶ|нести|to carry|verb|verb,godan
+伝わる|tsutawaru|つたわる|передаваться|to be conveyed|verb|verb,godan
+届く|todoku|とどく|дойти|to arrive/reach|verb|verb,godan
+渡す|watasu|わたす|передать|to hand over|verb|verb,godan
+咲く|saku|さく|цвести|to bloom|verb|verb,godan
+倒れる|taoreru|たおれる|падать intr.|to fall over|verb|verb,ichidan
+起こる|okoru|おこる|происходить|to occur|verb|verb,godan
+起こす|okosu|おこす|будить trans.|to wake sb.|verb|verb,godan
+泳ぐ|oyogu|およぐ|плавать|to swim|verb|verb,godan
+飛ぶ|tobu|とぶ|лететь|to fly|verb|verb,godan
+撮る|toru|とる|фотограф.|to take a photo|verb|verb,godan
+電気|denki|でんき|электрич.|electricity|noun|object
+光|hikari|ひかり|свет (n)|light|noun|nature
+影|kage|かげ|тень|shadow|noun|nature
+砂|suna|すな|песок|sand|noun|nature
+石|ishi|いし|камень|stone|noun|nature
+草|kusa|くさ|трава|grass|noun|nature
+虫|mushi|むし|насекомое|insect|noun|animal
+空気|kuuki|くうき|воздух|air|noun|nature
+温度|ondo|おんど|температура|temperature|noun|science
+音|oto|おと|звук|sound|noun|media
+声|koe|こえ|голос|voice|noun|body
+言葉|kotoba|ことば|слово|word|noun|language
+文章|bunshou|ぶんしょう|текст / составление|writing|noun|education
+道具|dougu|どうぐ|инструмент|tool|noun|object
+箱|hako|はこ|коробка|box|noun|object
+袋|fukuro|ふくろ|мешок|bag (sack)|noun|object
+万年筆|mannenhitsu|まんねんひつ|перьевая ручка|fountain pen|noun|object
+絵|e|え|картинка|picture/drawing|noun|art
+ゲーム|geemu|げーむ|игра|game|noun|hobby,katakana
+パーティー|paatii|ぱーてぃー|вечеринка|party|noun|hobby,katakana
+コンサート|konsaato|こんさーと|концерт|concert|noun|music,katakana
+ダンス|dansu|だんす|танец|dance|noun|hobby,katakana
+ピアノ|piano|ぴあの|пианино|piano|noun|music,katakana
+ギター|gitaa|ぎたー|гитара|guitar|noun|music,katakana
+ストーリー|sutoorii|すとーりー|история|story|noun|media,katakana
+アニメ|anime|あにめ|аниме|anime|noun|media,katakana
+漫画|manga|まんが|манга|manga|noun|media
+新聞|shinbun|しんぶん|газета|newspaper|noun|media
+雑誌|zasshi|ざっし|журнал|magazine|noun|media
+外国|gaikoku|がいこく|иностранная страна|foreign country|noun|place
+東京|toukyou|とうきょう|Токио|Tokyo|noun|place
+大阪|oosaka|おおさか|Осака|Osaka|noun|place
+京都|kyouto|きょうと|Киото|Kyoto|noun|place
+北海道|hokkaidou|ほっかいどう|Хоккайдо|Hokkaido|noun|place
+温泉|onsen|おんせん|онсен|hot spring|noun|travel
+神社|jinja|じんじゃ|синто-святилище|shrine|noun|place
+お寺|otera|おてら|будд. храм|temple|noun|place
+大学生|daigakusei|だいがくせい|студент вуза|university student|noun|people
+小学生|shougakusei|しょうがくせい|школьник нач.|elementary student|noun|people
+高校生|koukousei|こうこうせい|лицеист|high school student|noun|people
+病気|byouki|びょうき|болезнь|illness|noun|health
+怪我|kega|けが|травма|injury|noun|health
+心配|shinpai|しんぱい|беспокойство|worry (n)|noun|basic
+夢|yume|ゆめ|мечта|dream|noun|basic
+結婚|kekkon|けっこん|свадьба|marriage (n)|noun|culture
+赤ちゃん|akachan|あかちゃん|младенец|baby|noun|people
+いっぱい|ippai|いっぱい|полно; много|lots / full|adverb|basic
+似る|niru|にる|быть похожим|to resemble|verb|verb,ichidan
+残る|nokoru|のこる|оставаться|to remain|verb|verb,godan
+消える|kieru|きえる|исчезнуть|to disappear|verb|verb,ichidan
+燃える|moeru|もえる|гореть|to burn intr.|verb|verb,ichidan
+集める|atsumeru|あつめる|собирать trans.|to gather|verb|verb,ichidan
+集まる|atsumaru|あつまる|собираться intr.|to gather intr.|verb|verb,godan
+合う|au|あう|подходить|to fit / match|verb|verb,godan
+触る|sawaru|さわる|трогать|to touch|verb|verb,godan
+踏む|fumu|ふむ|ступать|to step on|verb|verb,godan
+触れる|fureru|ふれる|касаться|to touch lightly|verb|verb,ichidan
+磨く|migaku|みがく|чистить;полировать|to brush / polish|verb|verb,godan
+シャワー|shawaa|しゃわあ|душ|shower|noun|home,katakana
+オーブン|oobun|おーぶん|духовка|oven|noun|home,katakana
+ナイフ|naifu|ないふ|нож|knife|noun|object,katakana
+フォーク|fooku|ふぉーく|вилка|fork|noun|object,katakana
+スプーン|supuun|すぷーん|ложка|spoon|noun|object,katakana
+エレベーター|erebeetaa|えれべーたー|лифт|elevator|noun|place,katakana
+エスカレーター|esukareetaa|えすかれーたー|эскалатор|escalator|noun|place,katakana
+ポケット|poketto|ぽけっと|карман|pocket|noun|object,katakana
+ハンカチ|hankachi|はんかち|носовой платок|handkerchief|noun|clothing,katakana
+メモ|memo|めも|записка|memo|noun|object,katakana
+リンゴ|ringo|りんご|яблоко|apple|noun|food,katakana

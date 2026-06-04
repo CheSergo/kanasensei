@@ -1,0 +1,20 @@
+# Copy to Makefile.local (gitignored) for private VPS / SSH workflows.
+# Never commit Makefile.local with real passwords or hostnames.
+#
+#   cp Makefile.local.example Makefile.local
+
+# SSH_HOST = user@your-vps.example
+# SSH_PORT = 22
+# SUDO_PASS = your_sudo_password
+# CONTAINER_NAME = postgresql
+# HOST = your-vps.example
+# DB_USER_PASSWORD = your_db_password
+# SMTP_PASSWORD = your_smtp_password
+
+# Example private targets (add to Makefile.local after the variables above):
+#
+# .PHONY: connect backup
+# connect:
+# 	ssh -p $(SSH_PORT) $(SSH_HOST)
+# backup:
+# 	ssh -p $(SSH_PORT) $(SSH_HOST) "docker exec $(CONTAINER_NAME) pg_dump -U $(DB_USER) $(DB_NAME)" > backup.sql

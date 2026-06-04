@@ -1,0 +1,57 @@
+# Example stack — copy and adjust on the VPS:
+#   cp deploy/docker-compose.example.yml docker-compose.yml
+#   cp deploy/env/.env.example deploy/env/.env
+#   cp deploy/env/postgres.env.example deploy/env/postgres.env
+#   cp deploy/env/api.env.example deploy/env/api.env
+#   cp deploy/env/frontend.env.example deploy/env/frontend.env
+#   # edit *env files with real secrets, then:
+#   docker compose --env-file deploy/env/.env up -d
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    env_file:
+      - ./deploy/env/postgres.env
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "${POSTGRES_HOST_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    image: ${API_IMAGE:-kanasensei-api:latest}
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - ./deploy/env/api.env
+    ports:
+      - "127.0.0.1:${API_HOST_PORT:-4000}:4000"
+    # Matches Dockerfile CMD; override here if needed:
+    command:
+      - "-env=production"
+      - "-port=4000"
+      - "-limiter-enabled=true"
+      - "-limiter-rps=30"
+      - "-limiter-burst=50"
+      - "-cors-trusted-origins=https://kanasensei.ru https://www.kanasensei.ru"
+
+  # Uncomment if you build/serve the SPA from Compose (often nginx serves static files instead).
+  # frontend:
+  #   build:
+  #     context: ../frontend
+  #     args:
+  #       VITE_API_URL: ${PUBLIC_API_URL}
+  #   env_file:
+  #     - ./deploy/env/frontend.env
+  #   ports:
+  #     - "127.0.0.1:8080:80"
+
+volumes:
+  postgres_data:

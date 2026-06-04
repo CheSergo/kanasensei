@@ -1,0 +1,1 @@
+truncate table hiragana restart IDENTITY cascade;

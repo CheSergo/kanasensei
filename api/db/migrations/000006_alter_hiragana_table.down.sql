@@ -1,0 +1,2 @@
+ALTER TABLE hiragana
+    DROP COLUMN family RESTRICT

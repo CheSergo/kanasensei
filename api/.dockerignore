@@ -1,0 +1,16 @@
+# Git and IDE
+.git
+.gitignore
+
+# Misc
+**/terminals/
+
+# Secrets / local overlays (never bake into images)
+**/config.development.yaml
+**/config/*.local.*
+deploy/.env
+deploy/.env.production
+
+# Unused for production image context
+**/tools/
+**/node_modules/

@@ -1,0 +1,108 @@
+# Build proxy + SPA on CI / laptop; Postgres/API use registry images (`docker compose … build`).
+# Run from repo root: docker compose -f deploy/docker-compose.dev-build.yml build
+#
+# Postgres: copy deploy/.env.example → deploy/.env (optional; defaults in compose fallbacks).
+services:
+  nginx-proxy:
+    build:
+      context: ..
+      dockerfile: deploy/nginx-proxy/Dockerfile
+    image: kanasensei/nginx-proxy:dev
+    ports:
+      - "8080:80"
+      - "8443:443"
+    volumes:
+      - ./nginx-certs/fullchain.pem:/etc/nginx/certs/fullchain.pem:ro
+      - ./nginx-certs/privkey.pem:/etc/nginx/certs/privkey.pem:ro
+    networks:
+      - kanasensei
+    depends_on:
+      - frontend
+      - api
+
+  postgres:
+    image: postgres:16-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale-provider=icu --icu-locale=ru-RU"
+      POSTGRES_DB: ${POSTGRES_DB:-kanasensei}
+      POSTGRES_USER: ${POSTGRES_USER:-kanasensei}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+    volumes:
+      - postgres_data_dev:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    networks:
+      - kanasensei
+    healthcheck:
+      test:
+        ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kanasensei} -d ${POSTGRES_DB:-kanasensei}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  db-migrate:
+    image: migrate/migrate:v4.18.3
+    profiles: ["migrate"]
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./db/migrations:/migrations:ro
+    command:
+      - "-path=/migrations"
+      - "-database"
+      - "postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable"
+      - "-verbose"
+      - "up"
+
+  db-migrate-down:
+    image: migrate/migrate:v4.18.3
+    profiles: ["migrate-down"]
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./db/migrations:/migrations:ro
+    command:
+      - "-path=/migrations"
+      - "-database"
+      - "postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable"
+      - "-verbose"
+      - "down"
+      - "${MIGRATE_DOWN_STEPS:-1}"
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: deploy/frontend/Dockerfile
+    image: kanasensei/frontend:dev
+    expose:
+      - "80"
+    networks:
+      - kanasensei
+
+  api:
+    # Replace with path to your API Dockerfile or remote image built elsewhere
+    image: kanasensei/api:dev
+    restart: unless-stopped
+    expose:
+      - "4000"
+    networks:
+      - kanasensei
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-kanasensei}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-kanasensei}?sslmode=disable
+
+networks:
+  kanasensei:
+    driver: bridge
+
+volumes:
+  postgres_data_dev:

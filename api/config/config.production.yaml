@@ -1,0 +1,28 @@
+# Production service config (minimal on disk — real values prefer Dockerfile ENV +
+# docker run `--env-file` for secrets).
+#
+# See Dockerfile ENV defaults and deploy/.env.production.example (DB_PASSWORD, etc.).
+# Extra YAML keys ignored by YAMLConfig unmarshalling remain safe to keep here.
+env: production
+storage_path: "./storage.db"
+http_server:
+  address: "localhost:8082"
+  timeout: 4s
+  idle_timeout: 30s
+  user: ento
+
+# Filled/overridden via API_BASE_URL, DB_* (see Dockerfile)
+base_url: ""
+db_user: ""
+db_user_password: ""
+host: ""
+port: ""
+db_name: ""
+
+# SMTP (set via env or fill here for real sends). Empty smtp_host ⇒ log link only.
+# smtp_host: "smtp.example.com"
+# smtp_port: 587
+# smtp_username: ""
+# smtp_password: ""
+# smtp_from: "Kana Sensei <noreply@example.com>"
+# FRONTEND_BASE_URL / frontend_base_url — link in activation email (SPA origin)

@@ -1,0 +1,3 @@
+# Ignore secrets — README.md stays tracked via negation below
+*.pem
+*.key

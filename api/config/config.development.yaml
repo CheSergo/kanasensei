@@ -1,0 +1,16 @@
+# Local development defaults. Override with environment variables (see db/dbconfig/DBconfig.go).
+env: development
+base_url: http://localhost:4000
+frontend_base_url: http://localhost:5173
+
+db_user: kanasensei
+db_user_password: changeme
+host: 127.0.0.1
+port: "5432"
+db_name: kanasensei_dev
+
+# smtp_host: ""
+# smtp_port: 587
+# smtp_username: ""
+# smtp_password: ""
+# smtp_from: "Kana Sensei <noreply@example.com>"

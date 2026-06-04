@@ -1,0 +1,20 @@
+version: 0.1
+
+log:
+  level: warn
+
+storage:
+  filesystem:
+    rootdirectory: /var/lib/registry
+  # Useful on a dev box; tighten for shared machines
+  delete:
+    enabled: true
+
+http:
+  addr: :5000
+
+health:
+  storagedriver:
+    enabled: true
+    interval: 10s
+    threshold: 3
